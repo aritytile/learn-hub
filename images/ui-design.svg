@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<rect width="600" height="300" fill="#344767"/>
+<g stroke="#FEFAF6" stroke-opacity=".08"><path d="M0 50h600M0 100h600M0 150h600M0 200h600M0 250h600M100 0v300M200 0v300M300 0v300M400 0v300M500 0v300"/></g>
+<rect x="60" y="40" width="130" height="220" rx="14" fill="#FEFAF6"/>
+<rect x="74" y="56" width="102" height="60" rx="8" fill="#FF8500"/>
+<circle cx="125" cy="86" r="16" fill="#FEFAF6" opacity=".9"/>
+<rect x="74" y="128" width="80" height="9" rx="4" fill="#344767"/>
+<rect x="74" y="144" width="102" height="7" rx="3" fill="#344767" opacity=".4"/>
+<rect x="74" y="158" width="90" height="7" rx="3" fill="#344767" opacity=".4"/>
+<rect x="74" y="200" width="102" height="34" rx="17" fill="#EB6425"/>
+<rect x="215" y="70" width="130" height="190" rx="14" fill="#FEFAF6" opacity=".95"/>
+<rect x="229" y="86" width="102" height="9" rx="4" fill="#344767"/>
+<rect x="229" y="108" width="46" height="46" rx="8" fill="#FF8500"/><rect x="285" y="108" width="46" height="46" rx="8" fill="#EB6425"/>
+<rect x="229" y="164" width="46" height="46" rx="8" fill="#5b6b88"/><rect x="285" y="164" width="46" height="46" rx="8" fill="#f0e3d6"/>
+<rect x="229" y="222" width="102" height="20" rx="10" fill="#344767" opacity=".15"/>
+<path d="M390 215 C 420 120, 470 240, 520 110" fill="none" stroke="#FF8500" stroke-width="4"/>
+<rect x="383" y="208" width="14" height="14" fill="#FEFAF6" stroke="#FF8500" stroke-width="3"/>
+<rect x="513" y="103" width="14" height="14" fill="#FEFAF6" stroke="#FF8500" stroke-width="3"/>
+<circle cx="445" cy="170" r="7" fill="#FEFAF6" stroke="#EB6425" stroke-width="3"/>
+<path d="M455 165 L 490 130" stroke="#FEFAF6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g transform="translate(395 40)"><circle cx="14" cy="14" r="14" fill="#FF8500"/><circle cx="52" cy="14" r="14" fill="#EB6425"/><circle cx="90" cy="14" r="14" fill="#FEFAF6"/><circle cx="128" cy="14" r="14" fill="#5b6b88"/></g>
+<text x="410" y="275" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#FEFAF6">Aa</text>
+</svg>

@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learnly – Online courses you can finish</title>
+    <meta
+      name="description"
+      content="Learn web development, design, data and business with short video lessons, projects and mentors."
+    />
+
+    <!-- Bootstrap 5 + Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Your styles -->
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top site-nav">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"
+          ><i class="bi bi-mortarboard-fill me-2"></i>Learnly</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#courses">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#how">How it works</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#instructors">Instructors</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reviews">Reviews</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+          </ul>
+          <div class="d-flex gap-2" id="authArea">
+            <a href="#" class="btn btn-outline-navy">Log in</a>
+            <a href="#pricing" class="btn btn-brand">Start free</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="home">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <h1 class="display-4 fw-extrabold mb-3">
+                Learn a skill this month, not someday.
+              </h1>
+              <p class="lead text-navy-soft mb-4">
+                Short video lessons, hands-on projects and mentors who answer
+                within a day. Pick a course and finish it at your own pace.
+              </p>
+              <form
+                class="search-box mb-4"
+                role="search"
+                onsubmit="return false;"
+              >
+                <i class="bi bi-search"></i>
+                <input
+                  type="search"
+                  class="form-control"
+                  placeholder="What do you want to learn?"
+                  aria-label="Search courses"
+                />
+                <button class="btn btn-brand" type="submit">Search</button>
+              </form>
+              <div class="d-flex flex-wrap gap-4 hero-stats">
+                <div><strong>120+</strong><span>courses</span></div>
+                <div><strong>48,000</strong><span>learners</span></div>
+                <div><strong>4.8 / 5</strong><span>average rating</span></div>
+              </div>
+            </div>
+
+            <!-- Course player mock-up built with CSS -->
+            <div class="col-lg-6">
+              <div class="player">
+                <div class="player-screen">
+                  <button class="play-btn" aria-label="Play preview">
+                    <i class="bi bi-play-fill"></i>
+                  </button>
+                  <span class="code-line l1"></span>
+                  <span class="code-line l2"></span>
+                  <span class="code-line l3"></span>
+                  <span class="code-line l4"></span>
+                </div>
+                <div class="player-body">
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-2"
+                  >
+                    <h2 class="h6 mb-0">
+                      Lesson 4: Building a responsive layout
+                    </h2>
+                    <span class="badge badge-soft">12 min</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Course progress"
+                    aria-valuenow="62"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 62%"></div>
+                  </div>
+                  <small class="text-navy-soft"
+                    >62% of Web Development Basics complete</small
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="py-5 section-white">
+        <div class="container">
+          <h2 class="section-title">Browse by topic</h2>
+          <div class="row g-3">
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-code-slash"></i>Web development</a
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-palette"></i>Design</a
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-bar-chart-line"></i>Data</a
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-briefcase"></i>Business</a
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-megaphone"></i>Marketing</a
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <a href="#courses" class="topic"
+                ><i class="bi bi-translate"></i>Languages</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COURSES -->
+      <section id="courses" class="py-5">
+        <div class="container">
+          <div
+            class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3"
+          >
+            <div>
+              <h2 class="section-title mb-1">Popular courses</h2>
+              <p class="text-navy-soft mb-0">
+                Start with what other learners finish most.
+              </p>
+            </div>
+            <a href="#" class="btn btn-outline-navy">View all courses</a>
+          </div>
+
+          <div class="row g-4">
+            <!-- Course 1 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-a">
+                  <img
+                    src="images/web-development.svg"
+                    alt="Web development course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Web development</span>
+                  <h3 class="h5">Web Development Basics</h3>
+                  <p class="text-navy-soft">
+                    Build and publish your first responsive website with HTML,
+                    CSS and Bootstrap.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 8 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.9
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 9,400
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">12,000 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- Course 2 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-b">
+                  <img
+                    src="images/ui-design.svg"
+                    alt="UI design course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Design</span>
+                  <h3 class="h5">UI Design Fundamentals</h3>
+                  <p class="text-navy-soft">
+                    Learn layout, color and typography, then design three app
+                    screens in Figma.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 6 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.8
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 6,150
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">10,000 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- Course 3 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-c">
+                  <img
+                    src="images/data-analysis.svg"
+                    alt="Data analysis course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Data</span>
+                  <h3 class="h5">Data Analysis with Excel</h3>
+                  <p class="text-navy-soft">
+                    Clean data, build pivot tables and present clear charts to
+                    your team.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 5 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.7
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 7,820
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">8000 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- Course 4 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-d">
+                  <img
+                    src="images/social-media-marketing.svg"
+                    alt="Social media marketing course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Marketing</span>
+                  <h3 class="h5">Social Media Marketing</h3>
+                  <p class="text-navy-soft">
+                    Plan a content calendar, grow an audience and measure what
+                    works.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 4 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.6
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 5,300
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">8000 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- Course 5 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-a">
+                  <img
+                    src="images/english-for-work.svg"
+                    alt="English for work course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Languages</span>
+                  <h3 class="h5">English for Work</h3>
+                  <p class="text-navy-soft">
+                    Write clear emails, speak up in meetings and handle
+                    interviews with confidence.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 10 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.8
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 11,900
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">19,500 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- Course 6 -->
+            <div class="col-md-6 col-lg-4">
+              <article class="course-card h-100">
+                <div class="course-thumb thumb-b">
+                  <img
+                    src="images/project-management.svg"
+                    alt="Project management course illustration"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-4">
+                  <span class="badge badge-soft mb-2">Business</span>
+                  <h3 class="h5">Project Management Essentials</h3>
+                  <p class="text-navy-soft">
+                    Scope, schedule and deliver projects on time using simple,
+                    proven tools.
+                  </p>
+                  <ul class="list-inline course-meta">
+                    <li class="list-inline-item">
+                      <i class="bi bi-clock"></i> 6 weeks
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-star-fill"></i> 4.7
+                    </li>
+                    <li class="list-inline-item">
+                      <i class="bi bi-people"></i> 4,760
+                    </li>
+                  </ul>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price">16,700 Birr</span>
+                    <a href="#" class="btn btn-brand btn-sm">Enroll now</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" class="py-5 section-navy">
+        <div class="container">
+          <h2 class="section-title text-white">
+            How learning on Learnly works
+          </h2>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="step">
+                <span class="step-no">1</span>
+                <h3 class="h5">Pick a course</h3>
+                <p>
+                  Choose a topic and see exactly what you will build before you
+                  enroll.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="step">
+                <span class="step-no">2</span>
+                <h3 class="h5">Watch short lessons</h3>
+                <p>
+                  Every video is 5 to 15 minutes, so you can learn on a lunch
+                  break.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="step">
+                <span class="step-no">3</span>
+                <h3 class="h5">Build a project</h3>
+                <p>
+                  Apply each lesson in a real project and get feedback from a
+                  mentor.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="step">
+                <span class="step-no">4</span>
+                <h3 class="h5">Earn a certificate</h3>
+                <p>Share your certificate on LinkedIn or add it to your CV.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="feature">
+                <i class="bi bi-phone"></i>
+                <h3 class="h5">Learn on any device</h3>
+                <p class="text-navy-soft mb-0">
+                  Start on your laptop and continue on your phone. Your progress
+                  stays in sync.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature">
+                <i class="bi bi-chat-dots"></i>
+                <h3 class="h5">Ask a mentor</h3>
+                <p class="text-navy-soft mb-0">
+                  Stuck on a lesson? Post a question and get an answer within 24
+                  hours.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature">
+                <i class="bi bi-download"></i>
+                <h3 class="h5">Download and study offline</h3>
+                <p class="text-navy-soft mb-0">
+                  Save videos and notes so you can keep learning without a
+                  connection.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSTRUCTORS -->
+      <section id="instructors" class="py-5 section-white">
+        <div class="container">
+          <h2 class="section-title">Learn from working professionals</h2>
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3">
+              <div class="instructor text-center">
+                <div class="avatar av-1">AT</div>
+                <h3 class="h6 mb-0">Aron Tilahun</h3>
+                <small class="text-navy-soft">Front-end developer</small>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="instructor text-center">
+                <div class="avatar av-2">DK</div>
+                <h3 class="h6 mb-0">Daniel Kebede</h3>
+                <small class="text-navy-soft">Product designer</small>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="instructor text-center">
+                <div class="avatar av-3">MT</div>
+                <h3 class="h6 mb-0">Meron Tesfay</h3>
+                <small class="text-navy-soft">Data analyst</small>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="instructor text-center">
+                <div class="avatar av-4">YG</div>
+                <h3 class="h6 mb-0">Yonas Girma</h3>
+                <small class="text-navy-soft">Marketing lead</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section id="reviews" class="py-5">
+        <div class="container">
+          <h2 class="section-title">What learners say</h2>
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <figure class="review h-100">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote>
+                  I built my portfolio site in the first three weeks and landed
+                  my first freelance client right after.
+                </blockquote>
+                <figcaption>Hana B., Web Development Basics</figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-4">
+              <figure class="review h-100">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i>
+                </div>
+                <blockquote>
+                  The lessons are short enough that I never fell behind. The
+                  mentor feedback on my projects was the best part.
+                </blockquote>
+                <figcaption>Samuel T., UI Design Fundamentals</figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-4">
+              <figure class="review h-100">
+                <div class="stars" aria-label="4 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i
+                  ><i class="bi bi-star"></i>
+                </div>
+                <blockquote>
+                  I now build the weekly sales report in an hour instead of a
+                  full day. Worth every minute.
+                </blockquote>
+                <figcaption>Liya M., Data Analysis with Excel</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section id="pricing" class="py-5 section-white">
+        <div class="container">
+          <h2 class="section-title text-center">Simple pricing</h2>
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <div class="plan h-100">
+                <h3 class="h5">Free</h3>
+                <p class="plan-price">0 Birr</p>
+                <ul class="plan-list">
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i> 10 free lessons
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i> Community forum
+                  </li>
+                  <li><i class="bi bi-check-circle-fill"></i> Mobile access</li>
+                </ul>
+                <a
+                  href="#"
+                  class="btn btn-outline-navy w-100"
+                  data-auth="signup"
+                  >Create free account</a
+                >
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="plan plan-featured h-100">
+                <span class="badge badge-brand mb-2">Most popular</span>
+                <h3 class="h5">Pro</h3>
+                <p class="plan-price">9400 Birr<small>/month</small></p>
+                <ul class="plan-list">
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i> All 120+ courses
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i> Mentor feedback
+                  </li>
+                  <li><i class="bi bi-check-circle-fill"></i> Certificates</li>
+                  <li>
+                    <i class="bi bi-check-circle-fill"></i> Offline downloads
+                  </li>
+                </ul>
+                <a href="#" class="btn btn-brand w-100" data-plan="pro"
+                  >Start Pro</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER / CTA -->
+      <section class="py-5">
+        <div class="container">
+          <div class="cta text-center">
+            <h2 class="mb-2">Get a free lesson in your inbox every week</h2>
+            <p class="mb-4">Short tips and course news. Unsubscribe anytime.</p>
+            <form
+              class="row g-2 justify-content-center"
+              onsubmit="return false;"
+            >
+              <div class="col-12 col-md-6 col-lg-5">
+                <label for="email" class="visually-hidden">Email address</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control form-control-lg"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="col-12 col-md-auto">
+                <button type="submit" class="btn btn-brand btn-lg w-100">
+                  Subscribe
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a class="navbar-brand fw-bold text-white" href="#home"
+              ><i class="bi bi-mortarboard-fill me-2"></i>Learnly</a
+            >
+            <p class="mt-3 mb-0">Online courses that fit into your week.</p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3 class="h6 text-white">Learn</h3>
+            <ul class="list-unstyled">
+              <li><a href="#courses">Courses</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#how">How it works</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3 class="h6 text-white">Company</h3>
+            <ul class="list-unstyled">
+              <li><a href="#instructors">Instructors</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h3 class="h6 text-white">Follow us</h3>
+            <div class="d-flex gap-3 fs-5">
+              <a href="#" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <p class="small mb-0">
+          &copy; <span data-year>2026</span> Learnly. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

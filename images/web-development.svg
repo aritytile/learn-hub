@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice">
+<rect width="600" height="300" fill="#FF8500"/>
+<circle cx="540" cy="40" r="90" fill="#FFA033" opacity=".5"/>
+<rect x="70" y="45" width="330" height="210" rx="14" fill="#FEFAF6"/>
+<path d="M70 59a14 14 0 0 1 14-14h302a14 14 0 0 1 14 14v22H70z" fill="#344767"/>
+<circle cx="92" cy="63" r="5" fill="#FF8500"/><circle cx="110" cy="63" r="5" fill="#FEFAF6" opacity=".7"/><circle cx="128" cy="63" r="5" fill="#FEFAF6" opacity=".4"/>
+<g font-family="monospace" font-size="15" font-weight="700">
+<text x="92" y="112" fill="#EB6425">&lt;html&gt;</text>
+<text x="110" y="136" fill="#344767">&lt;h1&gt;Hello&lt;/h1&gt;</text>
+<text x="110" y="160" fill="#5b6b88">&lt;div class="box"&gt;</text>
+<text x="128" y="184" fill="#344767">&lt;p&gt;Learn&lt;/p&gt;</text>
+<text x="110" y="208" fill="#5b6b88">&lt;/div&gt;</text>
+<text x="92" y="232" fill="#EB6425">&lt;/html&gt;</text></g>
+<rect x="430" y="85" width="100" height="180" rx="16" fill="#344767"/>
+<rect x="438" y="101" width="84" height="148" rx="6" fill="#FEFAF6"/>
+<rect x="446" y="111" width="68" height="22" rx="4" fill="#FF8500"/>
+<rect x="446" y="141" width="68" height="8" rx="4" fill="#344767" opacity=".6"/>
+<rect x="446" y="156" width="50" height="8" rx="4" fill="#344767" opacity=".4"/>
+<rect x="446" y="176" width="68" height="40" rx="5" fill="#EB6425" opacity=".85"/>
+<rect x="446" y="224" width="68" height="14" rx="5" fill="#344767"/>
+<text x="470" y="152" font-family="monospace" font-size="0"></text>
+<text x="395" y="285" font-family="monospace" font-size="34" font-weight="800" fill="#FEFAF6" opacity=".9">&lt;/&gt;</text>
+</svg>
