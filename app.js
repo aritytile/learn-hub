@@ -791,7 +791,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (act === "browse") {
       closeModal("dashModal");
       if ($("courses")) $("courses").scrollIntoView({ behavior: "smooth" });
-      else location.href = "index.html#courses";
+      else location.href = "courses.html";
     } else if (act) {
       var dd = getData();
       if (act === "continue") {

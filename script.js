@@ -146,6 +146,14 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  /* Search word or topic sent from the home page: courses.html?q=... or ?topic=... */
+  var params = new URLSearchParams(location.search);
+  if (cards.length && (params.get("q") || params.get("topic"))) {
+    currentTopic = (params.get("topic") || "").toLowerCase();
+    if (searchInput) searchInput.value = params.get("q") || "";
+    filterCourses();
+  }
+
   /* 8. Newsletter / email forms: validate and confirm */
   document.querySelectorAll(".cta form").forEach(function (form) {
     form.noValidate = true;

@@ -613,3 +613,14 @@ a {
   --bs-table-bg: transparent;
   --bs-table-color: var(--navy);
 }
+
+/* Author card in the home page footer */
+.author-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.15); border-radius: 16px; padding: 28px; }
+.author-label { color: #52c99a; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.author-card dt { font-size: .8rem; font-weight: 400; text-transform: uppercase; opacity: .7; }
+.author-card dd { color: #fff; font-weight: 700; margin: 0; }
+
+/* How it works page: white background, black text */
+.how-light { background: #fff; }
+.how-light .section-title, .how-light .step, .how-light .step h3, .how-light .step p { color: #000; }
+.how-light .step { border-color: #ddd; }
